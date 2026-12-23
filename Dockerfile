@@ -1,3 +1,3 @@
-FROM nginx:1.27
+FROM nginx:1.30.9
 
 COPY . /usr/share/nginx/html
